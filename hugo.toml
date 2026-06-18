@@ -6,3 +6,6 @@ enableRobotsTXT = true
 [params]
 headTitle = "2-3 알리미"
  
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
