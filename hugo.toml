@@ -1,0 +1,8 @@
+baseURL = 'https://2-3.서버.한국/'
+languageCode = 'ko-KR'
+title = '2-3 알리미'
+theme = "yinyang"
+enableRobotsTXT = true
+[params]
+headTitle = "2-3 알리미"
+ 
